@@ -1,0 +1,20 @@
+.btn {
+  background-color: transparent;
+  border: 0px;
+  padding: 5px;
+  cursor: pointer;
+  outline: none;
+}
+
+.tab-item {
+  color: #7b8794;
+  font-size: 25px;
+  padding: 5px;
+  margin: 5px;
+  list-style-type: none;
+}
+
+.active-tab {
+  color: #2563eb;
+  text-decoration: underline;
+}

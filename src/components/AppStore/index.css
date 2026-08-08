@@ -1,0 +1,55 @@
+.main-bg-container {
+  background-image: linear-gradient(to bottom, #fff1eb, #ace0f9);
+  height: 150vh;
+  font-family: 'Bree Serif';
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.main-heading {
+  font-size: 65px;
+  color: #1e293b;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.search-bar {
+  height: 50px;
+  border-color: gray;
+  width: 250px;
+  border-radius: 7px;
+  color: gray;
+  font-size: 23px;
+  border-width: 2px;
+  padding: 5px;
+}
+
+.search-icon {
+  height: 35px;
+  width: 35px;
+  margin-right: 10px;
+}
+
+.tab-container {
+  display: flex;
+  justify-content: space-around;
+}
+
+.horizontal-line {
+  color: #7b8794;
+  width: 70vh;
+}
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 10px;
+  margin: 10px;
+  text-align: center;
+}
